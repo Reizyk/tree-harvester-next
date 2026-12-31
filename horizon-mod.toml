@@ -1,0 +1,12 @@
+api = "0.2"
+id = "tree_harvester_next"
+name = "Tree Harvester Next"
+version = "1.0.0"
+authors = ["Reizyk"]
+license = "MIT"
+credits = "Inspired by Tree Harvester; an independent clean-room implementation for Horizon sharing no code or assets with it, and not affiliated with or endorsed by its author."
+description = "Fell whole trees with configurable Shift modes, optional domino felling and base drop collection, fast leaf decay with falling-leaf particles, vine & pale moss clearing, auto-replanting, and fair survival durability & hunger."
+homepage = "https://github.com/Reizyk/tree-harvester-next"
+issues = "https://github.com/Reizyk/tree-harvester-next/issues"
+side = "both"
+capabilities = ["registries"]

@@ -1,0 +1,23 @@
+[package]
+name = "tree_harvester_next"
+version = "1.0.0"
+edition = "2024"
+authors = ["Reizyk"]
+license = "MIT"
+repository = "https://github.com/Reizyk/tree-harvester-next"
+description = "Fell whole trees with configurable Shift modes, optional domino felling and base drop collection, fast leaf decay with falling-leaf particles, vine & pale moss clearing, auto-replanting, and fair survival durability & hunger."
+
+[workspace]
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api" }
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
